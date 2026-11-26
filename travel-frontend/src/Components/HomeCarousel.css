@@ -1,0 +1,4 @@
+.carousel-track {
+  display: flex;
+  will-change: transform;
+}

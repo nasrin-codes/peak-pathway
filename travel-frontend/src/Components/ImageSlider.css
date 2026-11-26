@@ -1,0 +1,9 @@
+slider-container {
+  position: relative;
+}
+
+/* Fluid fallback transitions for smooth slider indicators */
+.indicator-dot {
+  display: inline-block;
+  cursor: pointer;
+}

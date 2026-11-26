@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "fast-glob": "^3.3.3",
+    "micromatch": "^4.0.8",
+    "picomatch": "^4.0.7"
+  }
+}

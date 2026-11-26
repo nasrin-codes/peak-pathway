@@ -1,0 +1,37 @@
+.detail-banner-shadow {
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+}
+
+.overview-card {
+  border-left: 4px solid #10b981;
+}
+
+/* Modal Open Micro-Animations */
+.animate-fade-in {
+  animation: fadeInOverlay 0.25s ease-out forwards;
+}
+
+.animate-slide-up {
+  animation: slidePanelUp 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fadeInOverlay {
+  from { background-color: rgba(15, 23, 42, 0); }
+  to { background-color: rgba(15, 23, 42, 0.6); }
+}
+
+@keyframes slidePanelUp {
+  from { transform: translateY(30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@media (min-width: 768px) {
+  .animate-slide-up {
+    animation: slidePanelLeft 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+  
+  @keyframes slidePanelLeft {
+    from { transform: translateX(50px); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+  }
+}

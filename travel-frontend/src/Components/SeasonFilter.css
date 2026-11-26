@@ -1,0 +1,7 @@
+.season-pill {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.season-active-Spring { background-color: #ecfdf5; border-color: #10b981; color: #047857; }
+.season-active-Autumn { background-color: #fff7ed; border-color: #f97316; color: #c2410c; }
+.season-active-All { background-color: #f8fafc; border-color: #64748b; color: #334155; }
